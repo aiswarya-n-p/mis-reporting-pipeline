@@ -33,3 +33,8 @@ Productivity = Processed / Received | Accuracy = 1 - Errors / Processed | SLA = 
 
 ## Tech
 Python (pandas, openpyxl, matplotlib), Excel (SUMIFS, conditional formatting, charts)
+
+## Screenshots
+![Dashboard](docs/dashboard.png)
+![Reconciliation](docs/reconciliation.png)
+![Email](docs/email.png)
