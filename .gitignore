@@ -1,0 +1,5 @@
+myvenv/
+output/
+input_raw/
+__pycache__/
+*.pyc
